@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap');
+
+:root{
+  --bg-start: #b5d7ef;
+  --bg-end: #f6fbff;
+  --card-bg: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --input-bg: #f3f6fb;
+  --input-border: #e2e8f0;
+  --accent: #111827;
+  --accent-hover: #0b0f19;
+  --shadow: 0 18px 36px rgba(15, 23, 42, 0.12);
+  --radius: 22px;
+}
+
+/* Utility: visually-hidden for screen-reader-only labels */
+.sr-only{
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+*,
+*::before,
+*::after{
+  box-sizing: border-box;
+}
+
+html, body{
+  margin: 0;
+  min-height: 100%;
+  font-family: 'Space Grotesk', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  color: var(--text);
+}
+#root{
+  min-height: 100%;
+}
+:focus:not(:focus-visible){
+  outline: none;
+}
